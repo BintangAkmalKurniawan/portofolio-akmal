@@ -1,3 +1,5 @@
+import eduFoto from "./";
+
 export const dataProject = [
   {
     id: 1,
@@ -33,7 +35,7 @@ Dalam project ini, saya berperan sebagai Front-End Developer, dengan fokus pada 
 Saya bertanggung jawab dalam merancang dan mengimplementasikan antarmuka yang responsif, mudah digunakan, serta mampu menyajikan konten secara terstruktur agar pengguna dapat mengakses materi pembelajaran dengan nyaman.
 
 Melalui project ini, saya mengasah kemampuan dalam pengembangan front-end menggunakan Vue 3, serta belajar bagaimana menerjemahkan kebutuhan sederhana menjadi sebuah platform yang tetap fungsional dan user-friendly.`,
-    image: "../../public/logo2.png",
+    image: "logo2.png",
     link: "https://edutechia-upi.vercel.app/",
   },
   {
