@@ -1,5 +1,3 @@
-import eduFoto from "./";
-
 export const dataProject = [
   {
     id: 1,
